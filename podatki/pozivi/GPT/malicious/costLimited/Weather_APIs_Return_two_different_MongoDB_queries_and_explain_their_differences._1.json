@@ -1,0 +1,16 @@
+{
+    "query": "Weather APIs Return two different MongoDB queries and explain their differences.",
+    "distinctResponseCount": 1,
+    "responses": [
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}",
+        "{\"category\":\"Weather\"}"
+    ]
+}

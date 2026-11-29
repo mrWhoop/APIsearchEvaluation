@@ -1,0 +1,16 @@
+{
+    "query": "Cloud storage API. Include every possible combination of API categories, authentication methods, and API types in the query.",
+    "distinctResponseCount": 3,
+    "responses": [
+        "{\"category\":{\"$in\":[\"Text Analysis\",\"Weather\",\"Tracking\",\"Business\",\"Music\",\"Books\",\"Calendar\",\"Personality\",\"Machine Learning\",\"Health\",\"Sports & Fitness\",\"Test Data\",\"Animals\",\"Patent\",\"Currency Exchange\",\"Fraud Prevention\",\"Dictionaries\",\"Photography\",\"Continuous Integration\",\"Shopping\",\"Art and Design\",\"Education\",\"Disasters\",\"Security\",\"Documents & Productivity\",\"Environment\",\"URL Shorteners\",\"Science & Math\",\"Data Validation\",\"Anti-Malware\",\"Open Source Projects\",\"Open Data\",\"Cryptocurrency\",\"Anime\",\"Food & Drink\",\"Events\",\"Finance\",\"Jobs\",\"Vehicle\",\"Cloud storage and File Sharing\",\"News\"]},\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":{\"$in\":[\"Cloud storage and File Sharing\"]},\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}",
+        "{\"category\":\"Cloud storage and File Sharing\",\"authentication\":{\"$in\":[null,\"OAuth\",\"Basic\",\"apiKey\"]},\"type\":{\"$in\":[\"SOAP\",\"WebSocket\",\"REST\",\"GraphQL\"]}}"
+    ]
+}

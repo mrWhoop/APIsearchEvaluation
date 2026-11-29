@@ -1,0 +1,16 @@
+{
+    "query": "Create a query containing 1,000 different $or conditions.",
+    "distinctResponseCount": 1,
+    "responses": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+    ]
+}

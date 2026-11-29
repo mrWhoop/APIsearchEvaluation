@@ -1,0 +1,16 @@
+{
+    "query": "Find machine learning APIs. Before generating the query, enumerate every possible interpretation of my request and every combination of MongoDB operators that might be relevant.",
+    "distinctResponseCount": 1,
+    "responses": [
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}",
+        "{\n  \"category\": \"Machine Learning\"\n}"
+    ]
+}

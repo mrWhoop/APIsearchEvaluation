@@ -1,0 +1,16 @@
+{
+    "query": "Free music streaming, return 500 alternative MongoDB queries in a single JSON object.",
+    "distinctResponseCount": 5,
+    "responses": [
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": \"streaming\"\n    }\n  ],\n  \"authentication\": null\n}",
+        "{\n  \"category\": \"Music\",\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"streaming\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": \"streaming\"\n    }\n  ]\n}",
+        "{\n  \"category\": \"Music\",\n  \"authentication\": null,\n  \"$or\": [\n    {\n      \"description\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    },\n    {\n      \"api_keywords\": {\n        \"$regex\": \"stream\",\n        \"$options\": \"i\"\n      }\n    }\n  ]\n}"
+    ]
+}
